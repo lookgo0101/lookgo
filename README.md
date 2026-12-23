@@ -76,7 +76,7 @@ LookGo runs on your company's Windows PCs, picks up receiving addresses in the c
 |---|---|
 | SaaS, monthly | **25 USDT** / device / month, 10-device minimum |
 | SaaS, annual | **20 USDT** / device / month (240 USDT / device / year), 10-device minimum |
-| Private deployment | **10,000 USDT** one-time, full source code, unlimited devices |
+| Private deployment | **20,000 USDT** one-time, full source code, unlimited devices |
 
 Details: [lookgo.org/en/pricing](https://lookgo.org/en/pricing/)
 

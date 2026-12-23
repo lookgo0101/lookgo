@@ -76,7 +76,7 @@ LookGo 部署在公司的 Windows 电脑上，识别剪贴板和截图中的收�
 |---|---|
 | SaaS 月付 | **25 USDT** / 台 / 月，10 台起 |
 | SaaS 年付 | **20 USDT** / 台 / 月（240 USDT / 台 / 年），10 台起 |
-| 私有化部署 | **10,000 USDT** 一次性，交付完整源码，不限设备数 |
+| 私有化部署 | **20,000 USDT** 一次性，交付完整源码，不限设备数 |
 
 详见 [lookgo.org/zh/pricing](https://lookgo.org/zh/pricing/)
 
